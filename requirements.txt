@@ -1,0 +1,12 @@
+google-genai
+mcp
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+python-dotenv
+streamlit
+duckdb
+openpyxl
+scikit-learn>=1.2,<2.0
