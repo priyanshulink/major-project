@@ -30,6 +30,9 @@ dist/
 # Generated artifacts & charts
 charts/
 eda_report_*.md
+data/cleaned_dataset*.csv
+data/enriched_dataset_with_anomalies.csv
+data/treated_anomaly_dataset.csv
 
 # Operating System files
 .DS_Store
